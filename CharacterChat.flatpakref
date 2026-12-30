@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=uk.nordtek.CharacterChat
+Branch=stable
+Title=Character Chat
+Url=https://nord1441.github.io/flatpak/repo/
+SuggestRemoteName=nordtek
+IsRuntime=false
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+GPGKey=mDMEazSC5BYJKwYBBAHaRw8BAQdAgw2pfB/QZuU65xEqkJjSLluAuAJsrt8qfnV4jKZep3e0M25vcmR0ZWsgZmxhdHBhayA8bm9yZDE0NDFAdXNlcnMubm9yZXBseS5naXRodWIuY29tPoiTBBMWCgA7FiEElTiH5QHXGJjPjcd9H/UQVJI0SzIFAms0guQCGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQH/UQVJI0SzLpOgEA8jA/rjD6hlRojRL2Cd/URJ34ffWBlvYxloEpJMNkZhQA+wSYvOlATG6+nXnqAGj/dlxGDq5lOYKGSYh0Xn3YMMcK
